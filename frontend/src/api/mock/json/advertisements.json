@@ -1,0 +1,17 @@
+[
+  {
+    "id": "fenix",
+    "image": "/public/carousel/fenix2.png",
+    "productId": 8
+  },
+  {
+    "id": "ai",
+    "image": "/public/carousel/ai.png",
+    "productId": 2
+  },
+  {
+    "id": "jvm",
+    "image": "/public/carousel/jvm3.png",
+    "productId": 1
+  }
+]
